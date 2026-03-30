@@ -1,0 +1,85 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:  sans-serif;
+  background: linear-gradient(135deg, #87ceeb 0%, #1e90ff 100%);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 18px;
+  font-size: 2.2rem;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+.weather-container {
+  width: min(420px, 100%);
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 15px 38px rgba(0, 0, 0, 0.25);
+  padding: 24px 18px;
+}
+
+#city-input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
+  margin-bottom: 12px;
+  outline: none;
+}
+
+#city-input::placeholder {
+  color: #eef4ff;
+  opacity: 0.9;
+}
+
+#btn {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1b2a59;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(130deg, #ffb347, #ffcc33);
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+#btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
+
+#btn:active {
+  transform: translateY(1px);
+}
+
+#result {
+  margin-top: 16px;
+  min-height: 72px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.17);
+  padding: 12px;
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.4;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
